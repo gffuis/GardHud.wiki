@@ -1,0 +1,5 @@
+HTML is called hypertextmarkuplanguage
+. It is a base for creating a site. 
+Javascript, Typescript, Css, etc. belong to HTML.
+JS (Javascript), TS (typescript) is the script side, CSS is the design side, HTML is the source code side
+Javascript is Html
